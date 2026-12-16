@@ -87,7 +87,7 @@ class WassersteinRepair(PreProcessor):
 
     - ``method='ot'``: Uses optimal transport to repair all features jointly
       in the multidimensional case. Requires the ``POT`` package
-      (``pip install equiml[ot]``). Corresponds to [GGL19]_.
+      (``pip install fairkit[ot]``). Corresponds to [GGL19]_.
 
     Three repair types are available via ``repair_type``:
 
@@ -148,7 +148,7 @@ class WassersteinRepair(PreProcessor):
             except ImportError:
                 raise ImportError(
                     "Random repair with method='ot' requires the POT package. "
-                    "Install it with: pip install equiml[ot]"
+                    "Install it with: pip install fairkit[ot]"
                 )
         if method == "ot":
             try:
@@ -156,7 +156,7 @@ class WassersteinRepair(PreProcessor):
             except ImportError:
                 raise ImportError(
                     "method='ot' requires the POT package. "
-                    "Install it with: pip install equiml[ot]"
+                    "Install it with: pip install fairkit[ot]"
                 )
 
         self.repair_type = repair_type

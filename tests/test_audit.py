@@ -1,10 +1,10 @@
 import numpy as np
 import pytest
-from equiml import audit
-from equiml.result import AuditResult
-from equiml.metrics.base import MetricResult
-from equiml.metrics.discrete import DemographicParity, EqualizedOdds
-from equiml.metrics.continuous import AUCParity
+from fairkit import audit
+from fairkit.result import AuditResult
+from fairkit.metrics.base import MetricResult
+from fairkit.metrics.discrete import DemographicParity, EqualizedOdds
+from fairkit.metrics.continuous import AUCParity
 
 
 # ---------------------------------------------------------------------------

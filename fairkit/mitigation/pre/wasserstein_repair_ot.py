@@ -66,7 +66,7 @@ def _random_repair_ot(
     except ImportError:
         raise ImportError(
             "Random Repair with method='ot' requires the POT package. "
-            "Install it with: pip install equiml[ot]"
+            "Install it with: pip install fairkit[ot]"
         )
 
     rng = np.random.default_rng(random_state)

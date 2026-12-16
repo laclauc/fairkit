@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
-from equiml.mitigation.pre.wasserstein_repair import WassersteinRepair
-from equiml.mitigation.base import PreProcessingResult
+from fairkit.mitigation.pre.wasserstein_repair import WassersteinRepair
+from fairkit.mitigation.base import PreProcessingResult
 
 
 # ---------------------------------------------------------------------------

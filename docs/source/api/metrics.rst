@@ -4,35 +4,35 @@ metrics
 Base class
 ----------
 
-.. autoclass:: equiml.metrics.FairnessMetric
+.. autoclass:: fairkit.metrics.FairnessMetric
    :members:
 
-.. autoclass:: equiml.metrics.base.MetricResult
+.. autoclass:: fairkit.metrics.base.MetricResult
    :members:
 
 Discrete metrics
 ----------------
 
-.. autoclass:: equiml.metrics.DemographicParity
+.. autoclass:: fairkit.metrics.DemographicParity
    :members:
 
-.. autoclass:: equiml.metrics.EqualOpportunity
+.. autoclass:: fairkit.metrics.EqualOpportunity
    :members:
 
-.. autoclass:: equiml.metrics.EqualizedOdds
+.. autoclass:: fairkit.metrics.EqualizedOdds
    :members:
 
-.. autoclass:: equiml.metrics.PredictiveParity
+.. autoclass:: fairkit.metrics.PredictiveParity
    :members:
 
 Continuous metrics
 ------------------
 
-.. autoclass:: equiml.metrics.AUCParity
+.. autoclass:: fairkit.metrics.AUCParity
    :members:
 
-.. autoclass:: equiml.metrics.CalibrationParity
+.. autoclass:: fairkit.metrics.CalibrationParity
    :members:
 
-.. autoclass:: equiml.metrics.BrierParity
+.. autoclass:: fairkit.metrics.BrierParity
    :members:

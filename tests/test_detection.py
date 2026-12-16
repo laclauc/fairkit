@@ -1,6 +1,6 @@
 import numpy as np
 import pytest
-from equiml.detection import detect_pred_type
+from fairkit.detection import detect_pred_type
 
 
 class TestDetectPredType:

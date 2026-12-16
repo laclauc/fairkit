@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
-from equiml.mitigation.pre.reweighting import Reweighting
-from equiml.mitigation.base import PreProcessingResult
+from fairkit.mitigation.pre.reweighting import Reweighting
+from fairkit.mitigation.base import PreProcessingResult
 
 
 # ---------------------------------------------------------------------------

@@ -1,4 +1,4 @@
 audit
 =====
 
-.. autofunction:: equiml.audit
+.. autofunction:: fairkit.audit

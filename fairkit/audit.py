@@ -111,7 +111,7 @@ def audit(
     Examples
     --------
     >>> import numpy as np
-    >>> from equiml import audit
+    >>> from fairkit import audit
     >>> y_true = np.array([1, 0, 1, 0, 1, 0])
     >>> y_pred = np.array([1, 0, 0, 0, 1, 1])
     >>> sensitive = np.array([0, 0, 0, 1, 1, 1])

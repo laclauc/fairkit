@@ -1,5 +1,5 @@
 result
 ======
 
-.. autoclass:: equiml.result.AuditResult
+.. autoclass:: fairkit.result.AuditResult
    :members:

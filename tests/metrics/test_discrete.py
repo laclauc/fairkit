@@ -1,13 +1,13 @@
 import numpy as np
 import pytest
-from equiml.metrics.discrete import (
+from fairkit.metrics.discrete import (
     DemographicParity,
     EqualOpportunity,
     EqualizedOdds,
     PredictiveParity,
     _resolve_sensitive,
 )
-from equiml.metrics.base import MetricResult
+from fairkit.metrics.base import MetricResult
 
 
 # ---------------------------------------------------------------------------

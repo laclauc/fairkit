@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "equiml"
+name = "fairkit"
 version = "0.1.0"
 description = "Fairness auditing and mitigation for machine learning"
 readme = "README.md"
@@ -53,9 +53,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/laclauc/equiml"
-Repository = "https://github.com/laclauc/equiml"
-Documentation = "https://laclauc.github.io/equiml/"
+Homepage = "https://github.com/laclauc/fairkit"
+Repository = "https://github.com/laclauc/fairkit"
+Documentation = "https://laclauc.github.io/fairkit/"
 
 [tool.setuptools.packages.find]
-include = ["equiml*"]
+include = ["fairkit*"]

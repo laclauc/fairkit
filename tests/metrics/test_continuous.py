@@ -1,11 +1,11 @@
 import numpy as np
 import pytest
-from equiml.metrics.continuous import (
+from fairkit.metrics.continuous import (
     AUCParity,
     CalibrationParity,
     BrierParity,
 )
-from equiml.metrics.base import MetricResult
+from fairkit.metrics.base import MetricResult
 
 
 # ---------------------------------------------------------------------------

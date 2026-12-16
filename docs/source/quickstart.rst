@@ -7,7 +7,7 @@ Basic usage
 .. code-block:: python
 
    import numpy as np
-   from equiml import audit
+   from fairkit import audit
 
    result = audit(y_true, y_pred, sensitive, metrics="all")
    print(result)
@@ -18,7 +18,7 @@ Discrete predictions (labels)
 .. code-block:: python
 
    import numpy as np
-   from equiml import audit
+   from fairkit import audit
 
    y_true    = np.array([1, 0, 1, 0, 1, 0])
    y_pred    = np.array([1, 0, 0, 0, 1, 1])
@@ -66,8 +66,8 @@ Custom metrics
 
 .. code-block:: python
 
-   from equiml.metrics import FairnessMetric
-   from equiml.metrics.base import MetricResult
+   from fairkit.metrics import FairnessMetric
+   from fairkit.metrics.base import MetricResult
 
    class DisparateImpact(FairnessMetric):
 

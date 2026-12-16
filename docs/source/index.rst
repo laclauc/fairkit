@@ -1,12 +1,12 @@
-equiml — Fairness Auditing and Mitigation for Machine Learning
+fairkit — Fairness Auditing and Mitigation for Machine Learning
 ==============================================================
 
-**equiml** is a Python library for auditing and mitigating bias in machine learning models.
+**fairkit** is a Python library for auditing and mitigating bias in machine learning models.
 
 .. code-block:: python
 
    import numpy as np
-   from equiml import audit
+   from fairkit import audit
 
    result = audit(y_true, y_pred, sensitive, metrics="all")
    print(result)

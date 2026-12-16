@@ -4,23 +4,23 @@ mitigation
 Base classes
 ------------
 
-.. autoclass:: equiml.mitigation.base.FairnessMitigator
+.. autoclass:: fairkit.mitigation.base.FairnessMitigator
    :members:
 
-.. autoclass:: equiml.mitigation.base.PreProcessor
+.. autoclass:: fairkit.mitigation.base.PreProcessor
    :members:
 
-.. autoclass:: equiml.mitigation.base.PostProcessor
+.. autoclass:: fairkit.mitigation.base.PostProcessor
    :members:
 
-.. autoclass:: equiml.mitigation.base.PreProcessingResult
+.. autoclass:: fairkit.mitigation.base.PreProcessingResult
    :members:
 
 Pre-processing
 --------------
 
-.. autoclass:: equiml.mitigation.pre.reweighting.Reweighting
+.. autoclass:: fairkit.mitigation.pre.reweighting.Reweighting
    :members:
 
-.. autoclass:: equiml.mitigation.pre.wasserstein_repair.WassersteinRepair
+.. autoclass:: fairkit.mitigation.pre.wasserstein_repair.WassersteinRepair
    :members:

@@ -8,7 +8,7 @@ A model is considered **biased** when its predictions systematically
 disadvantage certain groups defined by sensitive attributes such as
 gender, age, or ethnicity.
 
-equiml provides tools to **measure** and **mitigate** this bias.
+fairkit provides tools to **measure** and **mitigate** this bias.
 
 Sensitive attributes
 --------------------
@@ -17,7 +17,7 @@ A sensitive attribute is a feature that defines groups across which
 fairness should be evaluated. Examples include gender, age group,
 or ethnicity.
 
-equiml accepts sensitive attributes as NumPy arrays:
+fairkit accepts sensitive attributes as NumPy arrays:
 
 .. code-block:: python
 
@@ -32,7 +32,7 @@ For intersectional analysis, pass a list of arrays:
 Fairness metrics
 ----------------
 
-equiml implements two families of metrics.
+fairkit implements two families of metrics.
 
 **Metrics on discrete predictions (labels)**
 
@@ -102,5 +102,5 @@ Kleinberg et al. 2016).
 This means that **the choice of metric matters** — different metrics
 can lead to different conclusions about whether a model is fair.
 
-equiml lets you compute all metrics at once so you can make an
+fairkit lets you compute all metrics at once so you can make an
 informed decision.
