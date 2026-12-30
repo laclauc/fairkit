@@ -132,7 +132,6 @@ class TestFAUSTAware:
         assert _empirical_w2(y_large, s_te) < 0.3 * _empirical_w2(y_base, s_te)
         assert _empirical_w2(y_large, s_te) < _empirical_w2(y_small, s_te)
 
-        # For small TV penalty, some points exceed threshold and stay untouched
         y_tr_base = est_small.predict_base(X_tr)
         y_tr_small = est_small.predict(X_tr, s=s_tr)
         assert np.any(np.isclose(y_tr_small, y_tr_base, atol=1e-10))
@@ -144,7 +143,6 @@ class TestFAUSTAware:
         est = FAUSTAware(LinearRegression(), penalty="w2", lambda_=1.0).fit(
             X_tr, y_tr, s=s_str
         )
-        # Predict on a batch containing only one of the two groups
         s_only_a = np.full(10, "group_a")
         preds = est.predict(X_tr[:10], s=s_only_a)
         assert preds.shape == (10,)
@@ -245,7 +243,6 @@ class TestFAUSTUnaware:
             sinkhorn_reg=0.1,
         ).fit(X_tr, y_tr, s=s_tr)
 
-        # Original passed instances must remain unfitted
         assert not hasattr(base_reg, "coef_")
         assert not hasattr(s_clf, "coef_")
         assert not hasattr(fair_reg, "_fit_X")
@@ -297,7 +294,7 @@ class TestFAUSTUnaware:
 
 
 # ---------------------------------------------------------------------------
-# Scikit-learn compatibility (clone, Pipeline, GridSearchCV, Metadata Routing)
+# Compartibility with scikit-learn
 # ---------------------------------------------------------------------------
 
 
@@ -355,7 +352,6 @@ class TestSklearnIntegration:
 
         with sklearn.config_context(enable_metadata_routing=True):
             pipe.fit(X, y, s=s)
-            # Predict and score require only X (no s)
             preds = pipe.predict(X)
             score = pipe.score(X, y)
 
@@ -366,7 +362,6 @@ class TestSklearnIntegration:
         X, y, s = _make_confounded_regression(n_samples=120, seed=23)
 
         with sklearn.config_context(enable_metadata_routing=True):
-            # Aware: default scoring=None routes `s` to FAUSTAware.score(X, y, s=s)
             cv_aware = GridSearchCV(
                 FAUSTAware(Ridge(), penalty="w2", lambda_=1.0),
                 param_grid={"model__alpha": [0.1, 10.0], "lambda_": [0.5, 2.0]},
@@ -375,7 +370,6 @@ class TestSklearnIntegration:
             cv_aware.fit(X, y, s=s)
             assert cv_aware.best_estimator_.predict(X[:10], s=s[:10]).shape == (10,)
 
-            # Unaware: works with standard built-in sklearn scorers
             cv_unaware = GridSearchCV(
                 FAUSTUnaware(
                     Ridge(),
