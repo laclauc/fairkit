@@ -1,4 +1,10 @@
-from .base import FairnessMitigator, PreProcessor, PostProcessor, PreProcessingResult
+from .base import FairnessMitigator, PostProcessor, PreProcessingResult, PreProcessor
+from .post import (
+    BaseAwarePostProcessingRegressor,
+    BaseUnawarePostProcessingRegressor,
+    FAUSTAware,
+    FAUSTUnaware,
+)
 from .pre import Reweighting, WassersteinRepair
 
 __all__ = [
@@ -8,4 +14,8 @@ __all__ = [
     "PreProcessingResult",
     "Reweighting",
     "WassersteinRepair",
+    "BaseAwarePostProcessingRegressor",
+    "BaseUnawarePostProcessingRegressor",
+    "FAUSTAware",
+    "FAUSTUnaware",
 ]
