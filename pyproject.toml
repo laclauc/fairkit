@@ -43,6 +43,8 @@ docs = [
 dev = [
     "pytest>=7.0",
     "pytest-cov",
+    "pre-commit",
+    "ruff",
     "scipy>=1.10",
     "matplotlib>=3.7",
     "POT>=0.9",
@@ -59,3 +61,10 @@ Documentation = "https://laclauc.github.io/fairkit/"
 
 [tool.setuptools.packages.find]
 include = ["fairkit*"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
